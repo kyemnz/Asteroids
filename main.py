@@ -40,7 +40,7 @@ def main():
                 if bullet.collides_with(meteor):
                     log_event("asteroid_shot")
                     bullet.kill()
-                    meteor.kill() 
+                    meteor.split() 
             if meteor.collides_with(player):
                 log_event("player_hit")
                 print("Game over!")
